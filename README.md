@@ -1,4 +1,4 @@
-# <div align='center'>SENZY</div>
+# <div align='center'>Palz!</div>
 
 <p align="center">
 
