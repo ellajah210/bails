@@ -25,18 +25,18 @@ Requires **Node.js 20+** (this package is ESM-only; see [Import](#import)).
 
 From the npm registry (once published):
 ```bash
-npm install @senzystur/newbails
+npm install @ellajah210/bails
 ```
 
 Directly from GitHub:
 ```bash
-npm install github:ellajah/bails
+npm install github:ellajah210/bails
 ```
 
 Or add it to your `package.json` manually:
 ```json
 "dependencies": {
-  "@ellajah/bails": "latest"
+  "@ellajah210/bails": "latest"
 }
 ```
 
@@ -45,7 +45,7 @@ Already have a bot built on the original `@whiskeysockets/baileys` and don't wan
 name points to this fork:
 ```json
 "dependencies": {
-  "@whiskeysockets/baileys": "github:ellajah/bails"
+  "@whiskeysockets/baileys": "github:ellajah210/bails"
 }
 ```
 With this alias, keep using `require('@whiskeysockets/baileys')` in your code as-is — npm will
@@ -53,14 +53,14 @@ resolve it to this fork under the hood.
 
 You can also pin to a specific branch or commit:
 ```bash
-npm install github:ellajah/bails#main
+npm install github:ellajah210/bails#main
 ```
 
 ## Import
 
 ESM (works on every supported Node.js version):
 ```javascript
-import makeWASocket, { Browsers, DisconnectReason } from '@elajah/bails';
+import makeWASocket, { Browsers, DisconnectReason } from '@ellajah210/bails';
 ```
 
 CommonJS: the package is ESM-only, so `require()` only works on Node.js 22.12+ or 20.19+
@@ -69,7 +69,7 @@ CommonJS: the package is ESM-only, so `require()` only works on Node.js 22.12+ o
 const {
   default: makeWASocket,
   // other exports
-} = require('@ellajah/bails');
+} = require('@ellajah210/bails');
 ```
 
 ---
@@ -81,7 +81,7 @@ const {
 const {
   default: makeWASocket,
   Browsers
-} = require('@senzystur/newbails');
+} = require('@ellajah210/bails');
 
 const client = makeWASocket({
   browser: Browsers.senzy('Chrome')
@@ -101,7 +101,7 @@ const {
   default: makeWASocket,
   fetchLatestWaWebVersion,
   Browsers
-} = require('@ellajah/bails');
+} = require('@ellajah210/bails');
 
 async function start() {
   // fetchLatestWaWebVersion() resolves to { version, isLatest, error? }
@@ -129,7 +129,7 @@ start();
 const {
   default: makeWASocket,
   makeInMemoryStore
-} = require('@ellajah/bails');
+} = require('@ellajah210/bails');
 const pino = require('pino');
 
 const store = makeInMemoryStore({
