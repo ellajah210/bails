@@ -30,13 +30,13 @@ npm install @senzystur/newbails
 
 Directly from GitHub:
 ```bash
-npm install github:senzystur/newbails
+npm install github:ellajah/bails
 ```
 
 Or add it to your `package.json` manually:
 ```json
 "dependencies": {
-  "@senzystur/newbails": "latest"
+  "@ellajah/bails": "latest"
 }
 ```
 
@@ -45,7 +45,7 @@ Already have a bot built on the original `@whiskeysockets/baileys` and don't wan
 name points to this fork:
 ```json
 "dependencies": {
-  "@whiskeysockets/baileys": "github:senzystur/newbails"
+  "@whiskeysockets/baileys": "github:ellajah/bails"
 }
 ```
 With this alias, keep using `require('@whiskeysockets/baileys')` in your code as-is — npm will
@@ -53,14 +53,14 @@ resolve it to this fork under the hood.
 
 You can also pin to a specific branch or commit:
 ```bash
-npm install github:senzystur/newbails#main
+npm install github:ellajah/bails#main
 ```
 
 ## Import
 
 ESM (works on every supported Node.js version):
 ```javascript
-import makeWASocket, { Browsers, DisconnectReason } from '@senzystur/newbails';
+import makeWASocket, { Browsers, DisconnectReason } from '@elajah/bails';
 ```
 
 CommonJS: the package is ESM-only, so `require()` only works on Node.js 22.12+ or 20.19+
@@ -69,7 +69,7 @@ CommonJS: the package is ESM-only, so `require()` only works on Node.js 22.12+ o
 const {
   default: makeWASocket,
   // other exports
-} = require('@senzystur/newbails');
+} = require('@ellajah/bails');
 ```
 
 ---
@@ -101,7 +101,7 @@ const {
   default: makeWASocket,
   fetchLatestWaWebVersion,
   Browsers
-} = require('@senzystur/newbails');
+} = require('@ellajah/bails');
 
 async function start() {
   // fetchLatestWaWebVersion() resolves to { version, isLatest, error? }
@@ -129,7 +129,7 @@ start();
 const {
   default: makeWASocket,
   makeInMemoryStore
-} = require('@senzystur/newbails');
+} = require('@ellajah/bails');
 const pino = require('pino');
 
 const store = makeInMemoryStore({
